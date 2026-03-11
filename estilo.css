@@ -1,0 +1,371 @@
+/* --- Mis Ajustes Generales --- */
+
+* {
+
+    margin: 0;
+
+    padding: 0;
+
+    box-sizing: border-box;
+
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+
+}
+
+
+
+body {
+
+    background-color: #fff5f6; /* Rosa clarito para el fondo */
+
+    color: #333;
+
+    line-height: 1.6;
+
+}
+
+
+
+.container {
+
+    max-width: 1000px;
+
+    margin: 0 auto;
+
+    padding: 40px 20px;
+
+}
+
+
+
+/* --- Estilos del Menú y Header --- */
+
+#main-hader {
+
+    background-color: #ff4d6d; /* Rojo fresa principal */
+
+    color: #fff;
+
+    padding: 20px 0;
+
+    text-align: center;
+
+    position: sticky;
+
+    top: 0;
+
+    z-index: 1000;
+
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+
+}
+
+
+
+#main-hader h1 {
+
+    letter-spacing: 2px;
+
+    margin-bottom: 10px;
+
+}
+
+
+
+#navbar ul {
+
+    display: flex;
+
+    justify-content: center;
+
+    gap: 20px;
+
+    list-style: none;
+
+}
+
+
+
+#navbar a {
+
+    color: white;
+
+    text-decoration: none;
+
+    font-weight: bold;
+
+    transition: 0.3s;
+
+}
+
+
+
+#navbar a:hover {
+
+    color: #ffccd5;
+
+}
+
+
+
+/* --- Secciones de Información (Nosotros) --- */
+
+#aubot {
+
+    background: #fff;
+
+    text-align: center;
+
+    margin-top: 20px;
+
+    border-radius: 15px;
+
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+
+}
+
+
+
+#aubot h2 {
+
+    color: #c9184a;
+
+    margin-bottom: 15px;
+
+}
+
+
+
+#mission-vision {
+
+    display: flex;
+
+    gap: 20px;
+
+    justify-content: space-between;
+
+}
+
+
+
+.box {
+
+    flex: 1;
+
+    background: #ffccd5;
+
+    padding: 25px;
+
+    border-radius: 15px;
+
+    border: 2px dashed #ff4d6d;
+
+}
+
+
+
+.box h3 {
+
+    color: #a4133c;
+
+    margin-bottom: 10px;
+
+}
+
+
+
+/* --- Mi Galería de Productos --- */
+
+#gallery-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+
+    gap: 30px;
+
+    margin-top: 20px;
+
+}
+
+
+
+#product-card {
+
+    background: white;
+
+    padding: 20px;
+
+    border-radius: 15px;
+
+    text-align: center;
+
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+
+    transition: 0.3s;
+
+}
+
+
+
+#product-card:hover {
+
+    transform: translateY(-10px);
+
+}
+
+
+
+#product-card img {
+
+    max-width: 100%;
+
+    border-radius: 10px;
+
+    margin-bottom: 15px;
+
+    object-fit: cover;
+
+}
+
+
+
+.brand {
+
+    font-size: 0.8rem;
+
+    color: #888;
+
+    text-transform: uppercase;
+
+}
+
+
+
+.price {
+
+    color: #ff4d6d;
+
+    font-size: 1.5rem;
+
+    font-weight: bold;
+
+    margin: 10px 0;
+
+}
+
+
+
+/* --- Botones --- */
+
+.btn-cart, .btn-submit {
+
+    background-color: #ff4d6d;
+
+    color: white;
+
+    border: none;
+
+    padding: 10px 20px;
+
+    border-radius: 20px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+
+}
+
+
+
+.btn-cart:hover, .btn-submit:hover {
+
+    background-color: #c9184a;
+
+}
+
+
+
+/* --- Sección de Contacto (Correo abajo) --- */
+
+.contact-form {
+
+    display: flex;
+
+    flex-direction: column;
+
+    max-width: 500px;
+
+    margin: 40px auto; /* Centrado y con espacio arriba */
+
+    background: white;
+
+    padding: 30px;
+
+    border-radius: 15px;
+
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+
+}
+
+
+
+.contact-form label {
+
+    margin-top: 10px;
+
+    font-weight: bold;
+
+    color: #c9184a;
+
+}
+
+
+
+.contact-form input, .contact-form textarea {
+
+    padding: 10px;
+
+    margin-top: 5px;
+
+    border: 1px solid #ffccd5;
+
+    border-radius: 8px;
+
+    outline: none;
+
+}
+
+
+
+/* --- Pie de página --- */
+
+#main-footer {
+
+    background: #333;
+
+    color: white;
+
+    text-align: center;
+
+    padding: 20px;
+
+    margin-top: 50px;
+
+}
+
+
+
+/* Ajustes para Celular */
+
+@media (max-width: 600px) {
+
+    #mission-vision {
+
+        flex-direction: column;
+
+    }
+
+}
